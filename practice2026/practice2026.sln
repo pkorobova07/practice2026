@@ -29,6 +29,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "task07", "task07\task07.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "task07tests", "task07tests\task07tests.csproj", "{DF1A4D46-36AF-451E-85D3-8C5841DBCE3B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "task08", "task08\task08.csproj", "{4D67396E-A659-423C-A52D-CB8E1367085A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "task08tests", "task08tests\task08tests.csproj", "{74A1321F-2984-4648-B818-009BDB902C3A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -87,6 +91,14 @@ Global
 		{DF1A4D46-36AF-451E-85D3-8C5841DBCE3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DF1A4D46-36AF-451E-85D3-8C5841DBCE3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DF1A4D46-36AF-451E-85D3-8C5841DBCE3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D67396E-A659-423C-A52D-CB8E1367085A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D67396E-A659-423C-A52D-CB8E1367085A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D67396E-A659-423C-A52D-CB8E1367085A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D67396E-A659-423C-A52D-CB8E1367085A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74A1321F-2984-4648-B818-009BDB902C3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74A1321F-2984-4648-B818-009BDB902C3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74A1321F-2984-4648-B818-009BDB902C3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74A1321F-2984-4648-B818-009BDB902C3A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
