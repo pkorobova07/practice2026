@@ -90,5 +90,14 @@ namespace task14tests
             double X(double x) => x;
             Assert.Throws<ArgumentException>(() => DefiniteIntegral.Solve(5, 0, X, 1e-4, 4));
         }
+
+        [Fact]
+        public void SolveSingleThread_ReturnsSameAsSolveWithOneThread()
+        {
+            double X(double x) => x;
+            double result1 = DefiniteIntegral.Solve(0, 5, X, 1e-4, 1);
+            double result2 = DefiniteIntegral.SolveSingleThread(0, 5, X, 1e-4);
+            Assert.Equal(result1, result2, 1e-9);
+        }
     }
 }

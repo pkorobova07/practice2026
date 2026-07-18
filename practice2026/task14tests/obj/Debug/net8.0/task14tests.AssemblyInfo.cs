@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("task14tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f848555aba6439258f33168d5f0a45d9c7ce9f57")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2be83ea897279c97cfda9a42050a35847aa63261")]
 [assembly: System.Reflection.AssemblyProductAttribute("task14tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("task14tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
