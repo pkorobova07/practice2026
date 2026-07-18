@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "H6QBQywy0Dk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Полина\\Desktop\\practice2026\\practice2026\\task11\\task11.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Полина\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\5.3.0\\microsoft.codeanalysis.analyzers.5.3.0.nupkg.sha512",
+    "C:\\Users\\Полина\\.nuget\\packages\\microsoft.codeanalysis.common\\5.6.0\\microsoft.codeanalysis.common.5.6.0.nupkg.sha512",
+    "C:\\Users\\Полина\\.nuget\\packages\\microsoft.codeanalysis.csharp\\5.6.0\\microsoft.codeanalysis.csharp.5.6.0.nupkg.sha512",
+    "C:\\Users\\Полина\\.nuget\\packages\\microsoft.codeanalysis.csharp.scripting\\5.6.0\\microsoft.codeanalysis.csharp.scripting.5.6.0.nupkg.sha512",
+    "C:\\Users\\Полина\\.nuget\\packages\\microsoft.codeanalysis.scripting.common\\5.6.0\\microsoft.codeanalysis.scripting.common.5.6.0.nupkg.sha512",
+    "C:\\Users\\Полина\\.nuget\\packages\\microsoft.codedom.providers.dotnetcompilerplatform\\4.1.0\\microsoft.codedom.providers.dotnetcompilerplatform.4.1.0.nupkg.sha512",
+    "C:\\Users\\Полина\\.nuget\\packages\\system.codedom\\10.0.10\\system.codedom.10.0.10.nupkg.sha512",
+    "C:\\Users\\Полина\\.nuget\\packages\\system.collections.immutable\\10.0.1\\system.collections.immutable.10.0.1.nupkg.sha512",
+    "C:\\Users\\Полина\\.nuget\\packages\\system.reflection.metadata\\10.0.1\\system.reflection.metadata.10.0.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Пакет \"Microsoft.CodeDom.Providers.DotNetCompilerPlatform 4.1.0\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net8.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
+      "projectPath": "C:\\Users\\Полина\\Desktop\\practice2026\\practice2026\\task11\\task11.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Полина\\Desktop\\practice2026\\practice2026\\task11\\task11.csproj",
+      "libraryId": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
